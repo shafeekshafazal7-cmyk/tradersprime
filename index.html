@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Traders — Wholesale Household Articles, Chalai, Thiruvananthapuram</title>
+  <meta name="description" content="Prime Traders is Trivandrum's premier wholesale hub for household essentials, kitchenware, cleaning supplies, and home organization, located in Chalai Market.">
+  <!-- Google Fonts: Outfit and Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tabler Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <img src="assets/logo.png" alt="PT Logo" id="navLogo">
+        <div class="brand-text">
+          <span class="brand-name">Prime Traders</span>
+          <span class="brand-tagline">Chalai, Trivandrum</span>
+        </div>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#products">Wholesale Catalog</a>
+        <a href="#why-us">Partner Benefits</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="openCartBtn" onclick="toggleCartDrawer(true)">
+          <i class="ti ti-shopping-cart"></i>
+          <span class="cart-label">Quote Builder</span>
+          <span class="cart-badge" id="cartCountBadge">0</span>
+        </button>
+        <button class="mobile-nav-toggle" id="mobileNavToggle" onclick="toggleMobileMenu()">
+          <i class="ti ti-menu-2"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div class="mobile-nav-drawer" id="mobileNavDrawer">
+    <div class="mobile-drawer-header">
+      <span class="drawer-title">Menu</span>
+      <button class="close-btn" onclick="toggleMobileMenu()"><i class="ti ti-x"></i></button>
+    </div>
+    <div class="mobile-links">
+      <a href="#home" onclick="toggleMobileMenu()">Home</a>
+      <a href="#about" onclick="toggleMobileMenu()">About Us</a>
+      <a href="#products" onclick="toggleMobileMenu()">Wholesale Catalog</a>
+      <a href="#why-us" onclick="toggleMobileMenu()">Partner Benefits</a>
+      <a href="#contact" onclick="toggleMobileMenu()">Contact</a>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="ti ti-building-store"></i> TRIVANDRUM'S HOUSEHOLD WHOLESALE LEADER</span>
+        <h1>Your Trusted Wholesale Partner For Every Home</h1>
+        <p>Premium quality kitchenware, cleaning utilities, bath accessories, and home organization essentials. Supplying retail shops, supermarkets, and institutions across Kerala directly from Chalai Market.</p>
+        
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary btn-lg"><i class="ti ti-grid-pattern"></i> Explore Catalog</a>
+          <a href="#contact" class="btn btn-secondary btn-lg"><i class="ti ti-message-dots"></i> Request Price List</a>
+        </div>
+
+        <div class="hero-features">
+          <div class="hero-feat-item">
+            <i class="ti ti-discount-2"></i>
+            <span>Wholesale Prices</span>
+          </div>
+          <div class="hero-feat-item">
+            <i class="ti ti-package"></i>
+            <span>Case Pack Quantities</span>
+          </div>
+          <div class="hero-feat-item">
+            <i class="ti ti-truck-delivery"></i>
+            <span>Kerala-wide Shipping</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-brand-card">
+        <div class="brand-image-wrapper">
+          <img src="assets/warehouse_bg.png" alt="Prime Traders Banner" class="hero-banner-img">
+        </div>
+        <div class="brand-card-details">
+          <h3>Prime Traders</h3>
+          <p><i class="ti ti-map-pin"></i> Chalai, Thiruvananthapuram</p>
+          <div class="status-indicator">
+            <span class="dot pulse-dot"></span>
+            <span class="status-txt">Ready Stock Available</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section id="about" class="about">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="section-subtitle">WHO WE ARE</span>
+          <h2 class="section-title">Serving Kerala's Retailers Since Inception</h2>
+          <p class="lead">Located in the historical heart of Chalai, Thiruvananthapuram's commercial center, Prime Traders stands as the primary distribution partner for household essentials.</p>
+          <p>We source directly from leading national manufacturers and distribute globally tested household articles. By cutting out multi-layered distribution networks, we offer competitive wholesale margins to small and medium retail merchants, supermarkets, hotels, and institutions.</p>
+          
+          <div class="stats-row">
+            <div class="stat-box">
+              <span class="stat-num">500+</span>
+              <span class="stat-label">Active Retail Partners</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">1,000+</span>
+              <span class="stat-label">Household Products</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Stock Availability</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-cards">
+          <div class="about-feat-card">
+            <div class="card-icon"><i class="ti ti-building-warehouse"></i></div>
+            <h4>Massive Warehouse Stock</h4>
+            <p>Our large inventory repository in Chalai ensures we are never out of stock of your top-selling products, shielding you from supplier shortages.</p>
+          </div>
+          
+          <div class="about-feat-card">
+            <div class="card-icon"><i class="ti ti-refresh-dot"></i></div>
+            <h4>Agile Catalog Rotation</h4>
+            <p>We keep pace with modern household trends, regularly refreshing our stocks of kitchenware, organizers, and cleaning utilities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHOLESALE CATALOG SECTION -->
+  <section id="products" class="products">
+    <div class="section-container">
+      <div class="section-header">
+        <div>
+          <span class="section-subtitle">WHOLESALE CATALOG</span>
+          <h2 class="section-title">Browse Our Staple Products</h2>
+        </div>
+        <div class="mov-notice">
+          <i class="ti ti-info-circle"></i>
+          <span>Wholesale Order Minimum: <strong>5 Cases (Cartons)</strong></span>
+        </div>
+      </div>
+
+      <!-- SEARCH & FILTER BAR -->
+      <div class="catalog-controls">
+        <div class="search-box">
+          <i class="ti ti-search"></i>
+          <input type="text" id="productSearch" placeholder="Search wholesale items (e.g. Mop, Cookware, Basket)..." oninput="handleSearch()">
+        </div>
+        <div class="filter-tabs" id="categoryFilterTabs">
+          <button class="filter-tab active" onclick="filterCategory('all', this)">All Articles</button>
+          <button class="filter-tab" onclick="filterCategory('Kitchen', this)">Kitchen & Dining</button>
+          <button class="filter-tab" onclick="filterCategory('Cleaning', this)">Cleaning Utilities</button>
+          <button class="filter-tab" onclick="filterCategory('Organization', this)">Home Organization</button>
+          <button class="filter-tab" onclick="filterCategory('Bath', this)">Bath & Laundry</button>
+        </div>
+      </div>
+
+      <!-- PRODUCTS GRID -->
+      <div class="products-grid" id="productsGrid">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY PARTNER WITH US SECTION -->
+  <section id="why-us" class="why-us">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">PARTNER BENEFITS</span>
+        <h2 class="section-title">Why Sourcing From Prime Traders Makes Sense</h2>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon"><i class="ti ti-coins"></i></div>
+          <h3>Maximum Profit Margins</h3>
+          <p>We source products directly in bulk volumes, passing the economies of scale down to you. Enjoy better wholesale prices to maximize your shop's profits.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon"><i class="ti ti-scale"></i></div>
+          <h3>No Hidden Charges</h3>
+          <p>Honest business ethics. We provide clear, itemized GST bills (5% or 18% slabs) with zero hidden transport, handling, or packaging charges.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon"><i class="ti ti-truck"></i></div>
+          <h3>Fast Regional Logistics</h3>
+          <p>Located in Chalai Market, we have immediate access to regional shipping lines, guaranteeing fast dispatch across Thiruvananthapuram and Kerala.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon"><i class="ti ti-messages"></i></div>
+          <h3>Dedicated Account Support</h3>
+          <p>Direct communication via WhatsApp. Receive immediate stock updates, custom price quotes, and order status reports from Shafiq Shah and our sales team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & LOCATION SECTION -->
+  <section id="contact" class="contact">
+    <div class="section-container">
+      <div class="contact-grid">
+        <!-- CONTACT INFORMATION -->
+        <div class="contact-info">
+          <span class="section-subtitle">GET IN TOUCH</span>
+          <h2 class="section-title">Visit Our Wholesale Outlet</h2>
+          <p class="lead">Drop by our primary outlet in Chalai Market to inspect physical samples, discuss custom bulk orders, or place requests directly.</p>
+
+          <div class="contact-details">
+            <div class="detail-item">
+              <div class="detail-icon"><i class="ti ti-map-pin"></i></div>
+              <div>
+                <h5>Location</h5>
+                <p>Prime Traders, Chalai Bazaar, Thiruvananthapuram, Kerala, 695036</p>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <div class="detail-icon"><i class="ti ti-phone-call"></i></div>
+              <div>
+                <h5>Phone & WhatsApp Inquiry</h5>
+                <p>+91 94471 23456 (Shafiq Shah)</p>
+                <p>+91 98470 34567 (Wholesale Desk)</p>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <div class="detail-icon"><i class="ti ti-mail"></i></div>
+              <div>
+                <h5>Email Address</h5>
+                <p>sales@primetraders.in</p>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <div class="detail-icon"><i class="ti ti-clock"></i></div>
+              <div>
+                <h5>Operating Hours</h5>
+                <p>Monday – Saturday: 09:00 AM – 08:00 PM</p>
+                <p>Sunday: Closed</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTACT FORM & MOCK MAP -->
+        <div class="contact-form-wrap">
+          <div class="form-container">
+            <h3>Quick Wholesale Inquiry</h3>
+            <p>Fill out the form below to receive our complete price list or request a callback.</p>
+            
+            <form id="quickInquiryForm" onsubmit="handleInquirySubmit(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="iqName">Your Name *</label>
+                  <input type="text" id="iqName" required placeholder="e.g. Anand Nair">
+                </div>
+                <div class="form-group">
+                  <label for="iqPhone">Phone Number *</label>
+                  <input type="tel" id="iqPhone" required placeholder="e.g. 94471XXXXX">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="iqStore">Store Name / Business Name *</label>
+                <input type="text" id="iqStore" required placeholder="e.g. Nair Supermarket, Kazhakuttom">
+              </div>
+
+              <div class="form-group">
+                <label for="iqMessage">Tell us what you are looking for</label>
+                <textarea id="iqMessage" rows="3" placeholder="e.g. Looking for wholesale plastic buckets, steel dustbins, and kitchen utensils..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block"><i class="ti ti-send"></i> Submit Inquiry</button>
+            </form>
+          </div>
+
+          <!-- MOCK MAP OF CHALAI BAZAAR -->
+          <div class="map-card">
+            <div class="map-placeholder">
+              <div class="map-overlay">
+                <i class="ti ti-map-2"></i>
+                <h4>Chalai Wholesale Hub</h4>
+                <p>Centrally located in Trivandrum's main business corridor</p>
+                <a href="https://maps.google.com" target="_blank" class="btn btn-secondary btn-sm"><i class="ti ti-external-link"></i> Open Google Maps</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHOLESALE QUOTE CART DRAWER -->
+  <div class="cart-drawer-overlay" id="cartDrawerOverlay" onclick="toggleCartDrawer(false)"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <div class="cart-header-title">
+        <i class="ti ti-shopping-cart"></i>
+        <span>Wholesale Quote Builder</span>
+      </div>
+      <button class="close-btn" onclick="toggleCartDrawer(false)"><i class="ti ti-x"></i></button>
+    </div>
+
+    <!-- Minimum Order Status Indicator -->
+    <div class="mov-status-bar" id="movStatusBar">
+      <div class="mov-status-header">
+        <span class="mov-status-label" id="movStatusText">Min Order: 5 Cases</span>
+        <span class="mov-status-value" id="movStatusVal">0 / 5 Cases</span>
+      </div>
+      <div class="mov-progress-track">
+        <div class="mov-progress-fill" id="movProgressFill" style="width: 0%;"></div>
+      </div>
+      <div class="mov-alert" id="movAlertMsg">
+        <i class="ti ti-alert-triangle"></i> Add 5 case packs of products to submit request
+      </div>
+    </div>
+
+    <!-- CART ITEMS LIST -->
+    <div class="cart-items" id="cartItemsList">
+      <!-- Added dynamically by JS -->
+    </div>
+
+    <!-- BUYER DETAILS FORM -->
+    <div class="cart-checkout-form" id="cartCheckoutForm" style="display: none;">
+      <hr class="form-divider">
+      <h4>Retailer Details</h4>
+      
+      <div class="form-group">
+        <label for="cartBuyerName">Full Name *</label>
+        <input type="text" id="cartBuyerName" placeholder="Your name">
+      </div>
+      
+      <div class="form-group">
+        <label for="cartStoreName">Store / Business Name *</label>
+        <input type="text" id="cartStoreName" placeholder="e.g. Kerala Stores">
+      </div>
+
+      <div class="form-group">
+        <label for="cartDeliveryLoc">Delivery Location (City/Town) *</label>
+        <input type="text" id="cartDeliveryLoc" placeholder="e.g. Kowdiar, Trivandrum">
+      </div>
+    </div>
+
+    <!-- CART FOOTER -->
+    <div class="cart-drawer-footer" id="cartDrawerFooter">
+      <div class="summary-row">
+        <span>Total Items:</span>
+        <span id="cartTotalItems">0 items</span>
+      </div>
+      <div class="summary-row">
+        <span>Total Case Packs:</span>
+        <span id="cartTotalCases">0 cases</span>
+      </div>
+      <div class="summary-row grand-total" style="display: none;">
+        <span>Estimated Subtotal:</span>
+        <span id="cartSubtotal">₹0</span>
+      </div>
+      <div class="tax-note" id="cartTaxNote">* Wholesale pricing, GST invoice details, and transport will be discussed on follow-up.</div>
+
+      <div class="checkout-actions">
+        <button class="btn btn-primary btn-block" id="whatsappSubmitBtn" disabled onclick="submitQuote('whatsapp')">
+          <i class="ti ti-brand-whatsapp"></i> Submit Quote via WhatsApp
+        </button>
+        <button class="btn btn-secondary btn-block" id="emailSubmitBtn" disabled onclick="submitQuote('email')">
+          <i class="ti ti-mail"></i> Submit Quote via Email
+        </button>
+        <button class="btn-clear" onclick="clearQuoteCart()">Clear Quote Builder</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="brand">
+            <img src="assets/logo.png" alt="PT Logo" id="footerLogo">
+            <span class="brand-name">Prime Traders</span>
+          </a>
+          <p>Trivandrum's premier commercial hub for bulk supply of household articles, kitchenware, laundry buckets, and organizers.</p>
+          <div class="social-icons">
+            <a href="#"><i class="ti ti-brand-facebook"></i></a>
+            <a href="#"><i class="ti ti-brand-instagram"></i></a>
+            <a href="#"><i class="ti ti-brand-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Business Segments</h4>
+          <ul>
+            <li><a href="#products" onclick="filterCategory('Kitchen')">Kitchenware Wholesale</a></li>
+            <li><a href="#products" onclick="filterCategory('Cleaning')">Cleaning Utilities</a></li>
+            <li><a href="#products" onclick="filterCategory('Organization')">Organization & Storage</a></li>
+            <li><a href="#products" onclick="filterCategory('Bath')">Bath & Laundry Products</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#why-us">Partner Benefits</a></li>
+            <li><a href="#contact">Contact & Map</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-info">
+          <h4>Wholesale Outlet</h4>
+          <p><i class="ti ti-map-pin"></i> Chalai Bazaar, Chalai, Thiruvananthapuram, Kerala 695036</p>
+          <p><i class="ti ti-phone"></i> +91 94471 23456</p>
+          <p><i class="ti ti-mail"></i> support@primetraders.in</p>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+      <div class="footer-bottom">
+        <p>&copy; 2026 Prime Traders, Chalai. All Rights Reserved. Crafted with care in Trivandrum.</p>
+        <p>GSTIN: 32XXXXX0000X1ZX | Category: Wholesale Household Articles</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="app.js"></script>
+</body>
+</html>
