@@ -670,7 +670,7 @@ let selectedCategory = 'all';
 let searchQuery = '';
 const MIN_ORDER_CASES = 5;
 const WHATSAPP_NUMBER = '919526426517'; // Wholesale Inquiry WhatsApp number
-const EMAIL_ADDRESS = 'sales@primetraders.in';
+const EMAIL_ADDRESS = 'tradersprime84@gmail.com';
 
 // INITIALIZATION
 document.addEventListener('DOMContentLoaded', () => {
