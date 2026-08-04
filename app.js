@@ -669,7 +669,7 @@ let cart = {}; // Schema: { [productId]: caseQuantity }
 let selectedCategory = 'all';
 let searchQuery = '';
 const MIN_ORDER_CASES = 5;
-const WHATSAPP_NUMBER = '919447123456'; // Shafiq Shah
+const WHATSAPP_NUMBER = '919526426517'; // Wholesale Inquiry WhatsApp number
 const EMAIL_ADDRESS = 'sales@primetraders.in';
 
 // INITIALIZATION
