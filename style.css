@@ -1718,3 +1718,20 @@ footer {
     text-align: center;
   }
 }
+
+/* RESPONSIVE BRAND TAGLINE ADJUSTMENTS */
+@media (max-width: 768px) {
+  .brand-tagline {
+    font-size: 8px;
+    letter-spacing: 0.5px;
+  }
+}
+
+@media (max-width: 576px) {
+  .brand-tagline {
+    max-width: 170px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
